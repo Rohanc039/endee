@@ -1,0 +1,26 @@
+Welcome to the RAG Chatbot Documentation
+
+This is a sample document to demonstrate the Retrieval-Augmented Generation (RAG) chatbot functionality.
+
+What is RAG?
+RAG combines the power of large language models with external knowledge retrieval. It allows AI systems to access and incorporate information from vast amounts of data, providing more accurate and contextually relevant responses.
+
+Key Components:
+1. Vector Database: Stores document embeddings for efficient similarity search
+2. Embedding Model: Converts text into numerical vectors
+3. Large Language Model: Generates human-like responses
+4. Retrieval System: Finds relevant information from the knowledge base
+
+How it Works:
+1. Documents are processed and converted into embeddings
+2. User queries are also embedded
+3. Similar documents are retrieved from the vector database
+4. The LLM uses this context to generate informed responses
+
+Benefits:
+- Reduces hallucinations by grounding responses in real data
+- Provides up-to-date information
+- Allows for domain-specific knowledge integration
+- Improves response accuracy and relevance
+
+This chatbot uses Endee as the vector database, Sentence Transformers for embeddings, and Ollama with Llama 3 for text generation.
